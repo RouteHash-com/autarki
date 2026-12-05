@@ -1,7 +1,7 @@
 services:
   # One shot, as root, so ./data belongs to the wallet user. No network.
   prepare:
-    image: sha256:4b20e2e11fea146e1e75d2e2e4a0b24673e21f8de1f9178fc7fabbb06d0b3006
+    image: sha256:6cbfc5c781a84a34c836dbeb4f127768e7e448bedcad0ac95157741f6251fb24
     pull_policy: never
     user: "0:0"
     network_mode: none
@@ -20,7 +20,7 @@ services:
     volumes:
       - ./data:/data
   autarki:
-    image: sha256:4b20e2e11fea146e1e75d2e2e4a0b24673e21f8de1f9178fc7fabbb06d0b3006
+    image: sha256:6cbfc5c781a84a34c836dbeb4f127768e7e448bedcad0ac95157741f6251fb24
     pull_policy: never
     user: "1000:1000"
     read_only: true
